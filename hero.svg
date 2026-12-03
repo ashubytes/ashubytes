@@ -1,0 +1,39 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061b14"/>
+      <stop offset="55%" stop-color="#09291e"/>
+      <stop offset="100%" stop-color="#101c2b"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d084"/>
+      <stop offset="55%" stop-color="#21cba1"/>
+      <stop offset="100%" stop-color="#638cff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="20" fill="none" stroke="#1d5741"/>
+
+  <circle cx="1020" cy="110" r="145" fill="#00d084" opacity=".055"/>
+  <circle cx="1080" cy="120" r="95" fill="#638cff" opacity=".06"/>
+
+  <text x="65" y="52" font-family="monospace" font-size="15" fill="#52d9a3">● AVAILABLE FOR OPPORTUNITIES</text>
+
+  <text x="65" y="123" font-family="Arial,sans-serif" font-size="58" font-weight="bold" fill="#ffffff">Ashu Sharma</text>
+
+  <text x="68" y="163" font-family="Arial,sans-serif" font-size="23" fill="#83e5bd">Software Engineer  |  AI Developer</text>
+
+  <text x="68" y="196" font-family="Arial,sans-serif" font-size="16" fill="#a7c8b9">Building intelligent solutions through code and creativity.</text>
+
+  <g stroke="url(#wave)" stroke-width="5" stroke-linecap="round" filter="url(#glow)">
+    <path d="M65 235 V229 M85 235 V217 M105 235 V225 M125 235 V211 M145 235 V218 M165 235 V199 M185 235 V207 M205 235 V219 M225 235 V191 M245 235 V202 M265 235 V214 M285 235 V225 M305 235 V208 M325 235 V190 M345 235 V204 M365 235 V217 M385 235 V194 M405 235 V183 M425 235 V207 M445 235 V219 M465 235 V201 M485 235 V185 M505 235 V211 M525 235 V221 M545 235 V207 M565 235 V189 M585 235 V175 M605 235 V203 M625 235 V216 M645 235 V194 M665 235 V184 M685 235 V207 M705 235 V218 M725 235 V198 M745 235 V181 M765 235 V201 M785 235 V215 M805 235 V196 M825 235 V181 M845 235 V207 M865 235 V220 M885 235 V199 M905 235 V185 M925 235 V210 M945 235 V222 M965 235 V204 M985 235 V216 M1005 235 V224 M1025 235 V211 M1045 235 V225 M1065 235 V217 M1085 235 V229 M1105 235 V224 M1125 235 V230"/>
+  </g>
+
+  <text x="65" y="265" font-family="monospace" font-size="12" fill="#64d6a6">C++  •  AI  •  FULL STACK  •  INNOVATION</text>
+</svg>
