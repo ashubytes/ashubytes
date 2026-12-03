@@ -1,44 +1,73 @@
 
+<!-- ================================================= -->
+<!-- ASHU SHARMA | PREMIUM GITHUB DEVELOPER PORTFOLIO -->
+<!-- ================================================= -->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00F7A5&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Ashu+Sharma+%F0%9F%91%8B;Software+Engineer+%7C+AI+Developer;5X+Hackathon+Winner+%F0%9F%8F%86;Building+Intelligent+Solutions" />
+<img src="./assets/hero.svg" width="100%" alt="Ashu Sharma Developer Banner"/>
 
-### Software Engineer | AI Developer | Problem Solver
+<br/>
 
-Building intelligent applications with code, creativity and AI.
-
-<img src="https://img.shields.io/badge/OPEN_TO_WORK-AVAILABLE-00C853?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/5X-HACKATHON_WINNER-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black"/>
-
-<a href="https://www.linkedin.com/in/ashusharma123">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
 <a href="https://github.com/ashubytes">
-<img src="https://img.shields.io/badge/GitHub-ashubytes-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-AVAILABLE-00C853?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<a href="https://linkedin.com/in/ashusharma123">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+</div>
+
+<!-- ABOUT -->
+
+## 👨‍💻 About Me
+
+Software Engineer and AI Developer passionate about building intelligent applications, solving complex problems and creating impactful technology.
+
+- 🎓 B.Tech Computer Science Engineering | 2027
+- 💻 C++ | Data Structures & Algorithms
+- 🤖 Artificial Intelligence & Generative AI
+- 🚀 Full Stack Application Development
+- 🏆 5X Hackathon Winner
+- 🌱 Exploring Multi-Agent AI Systems and scalable software
+
+---
+
+<!-- TECH STACK -->
+
+## ⚡ Tech Stack & Expertise
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+
+### Database & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode,postman" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Google_Gemini-AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-- 🎓 B.Tech CSE | 2027
-- 💻 Software Development & Problem Solving
-- 🧠 Data Structures & Algorithms with C++
-- 🤖 Artificial Intelligence & Generative AI
-- 🏆 5X Hackathon Winner
-- 🚀 Building real-world AI-powered applications
-
----
-
-## ⚡ Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,express,fastapi,flask,mysql,mongodb,git,github,firebase,vscode&perline=8"/>
-</p>
-
----
+<!-- HACKATHON WINNER -->
 
 ## 🏆 Achievements & Recognition
 
@@ -46,24 +75,39 @@ Building intelligent applications with code, creativity and AI.
 
 <table>
 <tr>
-<td align="center" width="200">
+<td align="center" width="230">
 
-# 🏆 5X
+<h1>🏆 5X</h1>
 
-## HACKATHON WINNER
+<h3>HACKATHON WINNER</h3>
 
-**NATIONAL LEVEL**
+<sub>NATIONAL LEVEL</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/INNOVATION-EXCELLENCE-00C853?style=flat-square"/>
 
 </td>
 <td>
 
-🥇 **1st Position** – BFIT Hacktober Fest
+### 🥇 1st Position
+**BFIT Hacktober Fest**
+<br/>
+Hardware Category
 
-🥈 **2nd Position** – KIET National Hackathon
+<br/>
 
-🥇 **1st Position** – Manthan 2K26
+### 🥈 2nd Position
+**KIET National Hackathon**
+<br/>
+Ghaziabad
 
-**Innovation | Hardware | AI | Problem Solving**
+<br/>
+
+### 🥇 1st Position
+**Manthan 2K26**
+<br/>
+Hardware Category
 
 </td>
 </tr>
@@ -73,36 +117,89 @@ Building intelligent applications with code, creativity and AI.
 
 ---
 
+<!-- FEATURED PROJECTS -->
+
 ## 🚀 Featured Projects
 
-### 🤖 NexusCRM
-AI-Powered Customer Support & CRM Platform
+<table>
+<tr>
+<td width="50%">
 
-`React` `TypeScript` `Node.js` `MySQL` `Gemini AI`
+### 🤖 NexusCRM
+
+AI-Powered Customer Support & CRM
+
+- AI Ticket Triage
+- Sentiment Analysis
+- Smart Reply Generation
+- Role-Based Access Control
+
+`React` `TypeScript` `Node.js` `MySQL`
+
+</td>
+<td width="50%">
 
 ### 🧠 NeuroSense AI
-EEG Brain Signal Monitoring & AI Sound Therapy
 
-`Python` `AI` `Gemini API` `EEG`
+EEG Brain Signal Monitoring Platform
+
+- EEG Signal Analysis
+- Brainwave Monitoring
+- AI EEG Report Analysis
+- Sound Therapy
+
+`Python` `Gemini AI` `EEG`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
 
 ### ⚡ SEMAR
+
 Multi-Agent AI Reasoning System
+
+- Agent Collaboration
+- Intelligent Reasoning
+- AI Task Execution
 
 `Python` `Gemini API` `Streamlit`
 
+</td>
+<td width="50%">
+
 ### 🔍 FraudShield AI
+
 Online Transaction Fraud Detection
+
+- Behaviour Analysis
+- Location-Based Detection
+- Transaction Monitoring
 
 `Python` `Django` `SQLite`
 
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
 ### 🔧 Opti-Check
-Award-winning Hardware Innovation Project
+
+Award-Winning Hardware Innovation Project
 
 `Hardware` `Sensors` `IoT`
 
+</td>
+</tr>
+</table>
+
 ---
 
-## 📊 GitHub Statistics
+<!-- OPEN SOURCE -->
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -112,13 +209,15 @@ Award-winning Hardware Innovation Project
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ashubytes&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=ashubytes&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+<!-- CONTRIBUTION ACTIVITY -->
+
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -128,32 +227,36 @@ Award-winning Hardware Innovation Project
 
 ---
 
-## 🎯 Currently Focusing On
+<!-- CURRENT FOCUS -->
 
-- Advanced DSA & Competitive Programming
+## 🎯 Current Focus
+
+- Advanced Data Structures & Algorithms
 - Software Development Engineering
 - Generative AI & Multi-Agent Systems
-- System Design
-- Building scalable applications
+- System Design & Problem Solving
+- Scalable Full Stack Applications
 
 ---
 
-## 🤝 Connect With Me
+<!-- CONNECT -->
+
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://linkedin.com/in/ashusharma123">
-<img src="https://img.shields.io/badge/LinkedIn-Ashu_Sharma-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Ashu_Sharma-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://github.com/ashubytes">
-<img src="https://img.shields.io/badge/GitHub-ashubytes-black?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-ashubytes-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-### 💻 CODE. BUILD. INNOVATE. REPEAT.
+### 💚 CODE. BUILD. INNOVATE. REPEAT.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7A5,100:0078D4&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D084,100:071B14&height=120&section=footer"/>
 
 </div>
