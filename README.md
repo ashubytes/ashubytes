@@ -192,6 +192,6 @@
 
 <!-- recent_projects starts -->
 
-_Your recent public projects will appear here automatically._
+- [semar-ai](https://github.com/ashubytes/semar-ai) — Self-Evolving Multi-Agent Reasoning System
 
 <!-- recent_projects ends -->
